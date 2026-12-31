@@ -1,4 +1,4 @@
-FROM python:3.9.4-slim
+FROM python:3.15.3-slim
 
 RUN groupadd --gid 1000 app && \
     useradd --create-home --gid 1000 --uid 1000 app
